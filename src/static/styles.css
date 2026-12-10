@@ -142,3 +142,61 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+/* Participants section styling */
+.participants-section {
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.participants-section > p {
+  margin-bottom: 0.25rem;
+}
+
+.participants-list {
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0;
+}
+
+.participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.2rem 0.35rem;
+  border-radius: 4px;
+}
+
+.participants-list li:nth-child(odd) {
+  background-color: #f7fafc;
+}
+
+.participant-email {
+  font-size: 0.85rem;
+  color: #4a5568;
+  word-break: break-all;
+}
+
+.unregister-btn {
+  background: none;
+  border: none;
+  color: #e53e3e;
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 0 0.25rem;
+  line-height: 1;
+}
+
+.unregister-btn:hover {
+  color: #c53030;
+  transform: scale(1.1);
+}
+
+.no-participants {
+  color: #a0aec0;
+  font-style: italic;
+  font-size: 0.85rem;
+  margin: 0.25rem 0 0;
+}
